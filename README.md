@@ -58,12 +58,6 @@ through software.
       <h3><a href="https://github.com/Jaddboi/Gambot">Gambot</a></h3>
       A Discord bot built for the University of Toronto
       Marvel Rivals community.
-      <br><br>
-      <img src="https://img.shields.io/badge/Player%20Statistics-4338CA?style=flat-square" alt="Player statistics">
-      <img src="https://img.shields.io/badge/Rank%20Tracking-4338CA?style=flat-square" alt="Rank tracking">
-      <img src="https://img.shields.io/badge/Match%20History-4338CA?style=flat-square" alt="Match history">
-      <img src="https://img.shields.io/badge/Interactive%20Scoreboards-4338CA?style=flat-square" alt="Scoreboards">
-      <br><br>
       Built with caching, rate-limit handling, command
       cooldowns, and automated testing.
       <br><br>
