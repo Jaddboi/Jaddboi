@@ -44,7 +44,7 @@ through software.
           Sampling-Based Motion Planning
         </a>
       </h3>
-      Comparing RRT, RRT*, and Informed RRT* through 1,350
+      Implemented and compared RRT, RRT*, and Informed RRT* through 1,350
       experimental runs across five environments.
       <br><br>
       <code>Python</code> <code>NumPy</code>
