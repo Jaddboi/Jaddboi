@@ -28,7 +28,7 @@ through software.
 
 - **Currently building:** StudyFlow, an AI-powered study platform.
 - **Previously:** Full-Stack Developer Intern at Nirvo.
-- **Exploring:** AI, robotics, algorithms, and optimization.
+- **Exploring:** AI, Fullstack/Backend Development, robotics, algorithms, and optimization.
 - **Based in:** Toronto, Canada.
 
 ## Selected Projects
